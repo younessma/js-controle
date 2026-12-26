@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+ fuunction validersaisie(text,type) {
+  let valeur
+  do{
+     valeur= prompt(donner la valeur ')
+     valuer= valeur.trim()
+     switch(type) {
+      case 'ref':
+        valeur = valeur.toUpperCase()
+        valide = valeur !==''
+        break;
+      case 'nom':
+        valeur = valeur.charAt(0).toUpperCase() + valeur.slice(1).toLowerCase()
+        valide = valeur !==''
+        break;
+      case 'tarif':
+        valide = valeur  !==''&& Number.isFinite(Number(valeur))&& Number(valeur) > 0
+        break;
+        Case 'duree':
+        valide = valeur  !==''&& Number.isFinite(Number(valeur))&& Number(valeur) > 0
+        break;
+
+     }
+     IF(!valide) {alert('valeur invalide')}
+  }while(!valide) 
+  return valeur
+}   
+
+  
+  
+  </script>
+</body>
+</html>
